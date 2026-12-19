@@ -93,6 +93,12 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <table>
 <tr><th width="93"></th><th align="left">Product</th><th align="left">What it does</th><th width="68"></th></tr>
 <tr>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rbittorrent"><img src="icons/rbittorrent.png" width="65" alt="rbittorrent"></a></td>
+<td><b>rbittorrent</b></td>
+<td>BitTorrent and Usenet in one fast Rust app for Windows, Linux and macOS, built to hold 10,000+ torrents with minimal memory. Drop-in for Sonarr and Radarr.</td>
+<td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rbittorrent" title="rbittorrent releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
+</tr>
+<tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/IMDBWatcharr"><img src="icons/watcharr.svg" width="65" alt="IMDb Watcharr"></a></td>
 <td><b>IMDb Watcharr</b></td>
 <td>Turns a public IMDb watchlist into a Radarr RSS feed and a Sonarr custom list, so your *arr stack picks up the same titles.</td>
@@ -333,6 +339,8 @@ noncommercial use; commercial use of all but IMDb Watcharr needs a licence:
   [Terms](https://github.com/LunarWerxs/DevWebUI/blob/main/LICENSING.md)
 - **IMDb Watcharr**: no commercial licence is sold, because IMDb's API does not allow commercial
   use of its data. [Terms](https://github.com/LunarWerxs/IMDBWatcharr/blob/main/LICENSING.md)
+- **rbittorrent**: proprietary, free for personal and qualified non-profit use; commercial active-slot
+  licences available at [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
 
 A few tools call a third-party AI or speech API, including RepoYeti's Smart Commit and
 QuickDictate. Those are **bring-your-own-key**: you supply your own provider
