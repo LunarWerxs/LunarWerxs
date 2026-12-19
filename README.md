@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/lunarwerx.com-15304D?style=for-the-badge&logo=safari&logoColor=white)](https://lunarwerx.com)
-[![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PsWpeNUzhk)
+[![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://lunarwerx.com/discord)
 [![GitHub stars](https://img.shields.io/github/stars/LunarWerxs?affiliations=OWNER&style=for-the-badge&logo=github&label=stars&color=E8492F)](https://github.com/LunarWerxs?tab=repositories&sort=stargazers)
 <br>
 [![34 products shipped](https://img.shields.io/badge/shipped-34%20products-2E5F92?style=for-the-badge)](https://lunarwerx.com)
@@ -33,10 +33,10 @@ Our most downloaded, picked by the counts, not by our favourites.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://sagethumbs.lunarwerx.com/"><img src="icons/showcase/sagethumbs.jpg" width="100%" alt="SageThumbs 2K: thumbnails for the 360+ formats Windows can't read"></a><br>
+<a href="https://sagethumbs.lunarwerx.com/"><img src="icons/showcase/sagethumbs.jpg" width="100%" alt="SageThumbs 2K: thumbnails for the 521 formats Windows can't read"></a><br>
 <sub>DESKTOP UTILITY · NEARLY 25,000 DOWNLOADS</sub><br>
 <b>SageThumbs 2K</b><br>
-Explorer thumbnails for 360+ file types Windows can't show, from a crash-isolated Rust shell extension.<br>
+Explorer thumbnails for 521 file types Windows can't show, from a crash-isolated Rust shell extension.<br>
 <a href="https://github.com/LunarWerxs/SageThumbs-2k/releases/latest">Download for Windows</a>
 </td>
 <td width="33%" valign="top">
@@ -69,10 +69,16 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <td width="68"><a href="https://quickdictate.lunarwerx.com/" title="QuickDictate website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/QuickDictate" title="QuickDictate source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
 </tr>
 <tr>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/ThatOneFile"><b>T1F</b></a></td>
+<td><b>ThatOneFile</b></td>
+<td>Instant, bloat-free native Rust file search for Windows, macOS, and Linux. Direct NTFS MFT, FSEvents, and inotify with O(1) live updates, CLI, and MCP.</td>
+<td width="68"><a href="https://thatonefile.com/" title="ThatOneFile website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/ThatOneFile" title="ThatOneFile releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
+</tr>
+<tr>
 <td width="93" height="90" align="center"><a href="https://vectormagik.lunarwerx.com/"><img src="icons/vectormagik.svg" width="65" alt="VectorMagik"></a></td>
 <td><b>VectorMagik</b></td>
 <td>Turns logos, artwork, pixel art and photos into clean SVG, PDF or EPS, and converts Photoshop, Illustrator, EPS and PDF files just as they look. Offline on Windows, Mac and Linux or right in your browser.</td>
-<td width="68"><a href="https://vectormagik.lunarwerx.com/" title="VectorMagik website"><img src="icons/_site.svg" width="17" alt="Website"></a></td>
+<td width="68"><a href="https://vectormagik.lunarwerx.com/" title="VectorMagik website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/VectorMagik" title="VectorMagik releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/YTSort"><img src="icons/ytsort.png" width="65" alt="YTSort"></a></td>
@@ -111,10 +117,10 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rlibusenet" title="rlibusenet storefront"><img src="icons/_code.svg" width="17" alt="Storefront"></a></td>
 </tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/IMDBWatcharr"><img src="icons/watcharr.svg" width="65" alt="IMDb Watcharr"></a></td>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/Watcharr"><img src="icons/watcharr.svg" width="65" alt="IMDb Watcharr"></a></td>
 <td><b>IMDb Watcharr</b></td>
 <td>Turns a public IMDb watchlist into a Radarr RSS feed and a Sonarr custom list, so your *arr stack picks up the same titles.</td>
-<td width="68"><a href="https://watcharr.lunarwerx.com" title="IMDb Watcharr website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/IMDBWatcharr" title="IMDb Watcharr source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
+<td width="68"><a href="https://watcharr.lunarwerx.com" title="IMDb Watcharr website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/Watcharr" title="IMDb Watcharr source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://askarr.com/"><img src="icons/askarr.svg" width="65" alt="Askarr"></a></td>
@@ -193,6 +199,12 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <td><b>DevWebUI</b></td>
 <td>A GUI <i>and</i> an MCP control plane for the dev servers already running on your machine. Humans click, agents automate the same daemon.</td>
 <td width="68"><a href="https://devwebui.lunarwerx.com/" title="DevWebUI website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/DevWebUI" title="DevWebUI source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
+</tr>
+<tr>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/MCP-MyPC"><b>MCP</b></a></td>
+<td><b>MCP-MyPC</b></td>
+<td>An MCP server that lets Claude, Codex, or ChatGPT use your computer, and your family's, through an end-to-end encrypted relay with no router setup.</td>
+<td width="68"><a href="https://github.com/LunarWerxs/MCP-MyPC" title="MCP-MyPC source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://codex.lunarwerx.com/"><img src="icons/codexforecast.svg" width="65" alt="Codex Forecast"></a></td>
@@ -298,7 +310,7 @@ Connections is our relationship workspace. The groups beside it are their own or
 
 <div align="center">
 
-<a href="https://discord.gg/PsWpeNUzhk"><img src="https://img.shields.io/badge/Join%20the%20LunarWerx%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=4752C4" alt="Join the LunarWerx Discord"></a>
+<a href="https://lunarwerx.com/discord"><img src="https://img.shields.io/badge/Join%20the%20LunarWerx%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=4752C4" alt="Join the LunarWerx Discord"></a>
 
 Questions, bug reports, feature ideas, or just showing what you built with these.<br>
 Every product has its own channel, and the people who wrote them are in there.
@@ -336,12 +348,12 @@ MIT-licensed open source, free for any use including commercial work, and YTSort
 Two of the apps are services rather than downloads: Connections has a free plan with paid Pass
 upgrades, and Accredited Capitalists is an invite-only membership.
 
-SageThumbs 2K, RepoYeti, QuickDictate, VectorMagik, DevWebUI and IMDb Watcharr are
+RepoYeti, QuickDictate, VectorMagik, DevWebUI and IMDb Watcharr are
 source-available under PolyForm Noncommercial. They are free for personal and other
-noncommercial use; commercial use of all but IMDb Watcharr needs a licence:
+noncommercial use; commercial use of all but IMDb Watcharr needs a licence.
+SageThumbs 2K is proprietary and free for personal and non-commercial use:
 
-- **SageThumbs 2K**: US$49 once (perpetual, with 12 months of updates) or US$2.99 a month,
-  per Windows installation. [Terms](https://sagethumbs.lunarwerx.com/#pricing)
+- **SageThumbs 2K**: Free for personal use (optional Supporter US$2/mo or US$20/yr for Quick preview, screenshots, OCR, sync and MCP); Business subscription US$5/mo or US$50/yr per Windows PC. [Terms](https://sagethumbs.lunarwerx.com/#pricing)
 - **RepoYeti**: US$79 per installation, perpetual, with 12 months of updates.
   [Terms](https://repoyeti.com/#pricing)
 - **QuickDictate**: US$19.99 once or US$1.99 a month, per installation.
@@ -350,7 +362,7 @@ noncommercial use; commercial use of all but IMDb Watcharr needs a licence:
 - **DevWebUI**: quoted on request through its commercial licence form.
   [Terms](https://github.com/LunarWerxs/DevWebUI/blob/main/LICENSING.md)
 - **IMDb Watcharr**: no commercial licence is sold, because IMDb's API does not allow commercial
-  use of its data. [Terms](https://github.com/LunarWerxs/IMDBWatcharr/blob/main/LICENSING.md)
+  use of its data. [Terms](https://github.com/LunarWerxs/Watcharr/blob/main/LICENSING.md)
 - **rbittorrent, rlibtorrent & rlibusenet**: proprietary, free for personal and qualified non-profit use via official `rbittorrent` builds; commercial active-slot, SDK, and OEM licences available at [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
 
 A few tools call a third-party AI or speech API, including RepoYeti's Smart Commit and
@@ -402,7 +414,7 @@ wants a Connections API key or an OAuth token, and the account is free.
 <details>
 <summary><b>Where do I ask something that isn't a bug?</b></summary>
 
-The [Discord](https://discord.gg/PsWpeNUzhk). Every "New issue" page on these repos also
+The [Discord](https://lunarwerx.com/discord). Every "New issue" page on these repos also
 links there, so a question never has to wear a bug report's clothes. Real bugs are still
 best as issues on the product's own repo, where they get tracked and closed.
 </details>
