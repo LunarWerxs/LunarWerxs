@@ -99,6 +99,18 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rbittorrent" title="rbittorrent releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
 </tr>
 <tr>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibtorrent"><img src="icons/rbittorrent.png" width="65" alt="rlibtorrent"></a></td>
+<td><b>rlibtorrent</b></td>
+<td>Native Rust BitTorrent engine and SDK powering rbittorrent. Full v1/v2 stack, adaptive write-burst storage, and 10,000+ torrent scale.</td>
+<td width="68"><a href="https://rlib.lunarwerx.com/" title="rlibtorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rlibtorrent" title="rlibtorrent storefront"><img src="icons/_code.svg" width="17" alt="Storefront"></a></td>
+</tr>
+<tr>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibusenet"><img src="icons/rbittorrent.png" width="65" alt="rlibusenet"></a></td>
+<td><b>rlibusenet</b></td>
+<td>Native Rust Usenet library powering rbittorrent: NNTP over TLS, yEnc decoding, PAR2 repair, and built-in RAR/ZIP/7z archive unpack.</td>
+<td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rlibusenet" title="rlibusenet storefront"><img src="icons/_code.svg" width="17" alt="Storefront"></a></td>
+</tr>
+<tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/IMDBWatcharr"><img src="icons/watcharr.svg" width="65" alt="IMDb Watcharr"></a></td>
 <td><b>IMDb Watcharr</b></td>
 <td>Turns a public IMDb watchlist into a Radarr RSS feed and a Sonarr custom list, so your *arr stack picks up the same titles.</td>
@@ -339,8 +351,7 @@ noncommercial use; commercial use of all but IMDb Watcharr needs a licence:
   [Terms](https://github.com/LunarWerxs/DevWebUI/blob/main/LICENSING.md)
 - **IMDb Watcharr**: no commercial licence is sold, because IMDb's API does not allow commercial
   use of its data. [Terms](https://github.com/LunarWerxs/IMDBWatcharr/blob/main/LICENSING.md)
-- **rbittorrent**: proprietary, free for personal and qualified non-profit use; commercial active-slot
-  licences available at [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
+- **rbittorrent, rlibtorrent & rlibusenet**: proprietary, free for personal and qualified non-profit use via official `rbittorrent` builds; commercial active-slot, SDK, and OEM licences available at [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
 
 A few tools call a third-party AI or speech API, including RepoYeti's Smart Commit and
 QuickDictate. Those are **bring-your-own-key**: you supply your own provider
