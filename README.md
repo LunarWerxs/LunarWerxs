@@ -354,9 +354,9 @@ noncommercial use; commercial use of all but IMDb Watcharr needs a licence.
 SageThumbs 2K is proprietary and free for personal and non-commercial use:
 
 - **SageThumbs 2K**: Free for personal use (optional Supporter US$2/mo or US$20/yr for Quick preview, screenshots, OCR, sync and MCP); Business subscription US$5/mo or US$50/yr per Windows PC. [Terms](https://sagethumbs.lunarwerx.com/#pricing)
-- **RepoYeti**: US$79 per installation, perpetual, with 12 months of updates.
+- **RepoYeti**: US$79 a year per installation (yearly subscription).
   [Terms](https://repoyeti.com/#pricing)
-- **QuickDictate**: US$19.99 once or US$1.99 a month, per installation.
+- **QuickDictate**: US$19.99 a year or US$1.99 a month, per installation (subscription).
   [Terms](https://github.com/LunarWerxs/QuickDictate#-license)
 - **VectorMagik**: US$9 a month per person for work use. [Terms](https://vectormagik.lunarwerx.com/)
 - **DevWebUI**: quoted on request through its commercial licence form.
