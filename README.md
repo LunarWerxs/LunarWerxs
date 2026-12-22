@@ -201,12 +201,6 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <td width="68"><a href="https://devwebui.lunarwerx.com/" title="DevWebUI website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/DevWebUI" title="DevWebUI source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
 </tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/MCP-MyPC"><b>MCP</b></a></td>
-<td><b>MCP-MyPC</b></td>
-<td>An MCP server that lets Claude, Codex, or ChatGPT use your computer, and your family's, through an end-to-end encrypted relay with no router setup.</td>
-<td width="68"><a href="https://github.com/LunarWerxs/MCP-MyPC" title="MCP-MyPC source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
-</tr>
-<tr>
 <td width="93" height="90" align="center"><a href="https://codex.lunarwerx.com/"><img src="icons/codexforecast.svg" width="65" alt="Codex Forecast"></a></td>
 <td><b>Codex Forecast</b></td>
 <td>A statistical read on the next Codex usage-limit reset, rebuilt on every load from the public record and the OpenAI status feed. Free email alerts.</td>
