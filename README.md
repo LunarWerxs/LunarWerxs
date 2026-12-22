@@ -8,7 +8,7 @@
 [![Discord](https://img.shields.io/badge/Discord-join_the_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://lunarwerx.com/discord)
 [![GitHub stars](https://img.shields.io/github/stars/LunarWerxs?affiliations=OWNER&style=for-the-badge&logo=github&label=stars&color=E8492F)](https://github.com/LunarWerxs?tab=repositories&sort=stargazers)
 <br>
-[![34 products shipped](https://img.shields.io/badge/shipped-34%20products-2E5F92?style=for-the-badge)](https://lunarwerx.com)
+[![33 products shipped](https://img.shields.io/badge/shipped-33%20products-2E5F92?style=for-the-badge)](https://lunarwerx.com)
 [![Free for personal use](https://img.shields.io/badge/price-free_for_personal_use-2ea44f?style=for-the-badge)](https://lunarwerx.com/pricing.md)
 [![MCP server](https://img.shields.io/badge/MCP-server%20live-6E56CF?style=for-the-badge)](https://lunarwerx.com/mcp)
 
@@ -189,12 +189,6 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <table>
 <tr><th width="93"></th><th align="left">Product</th><th align="left">What it does</th><th width="68"></th></tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://agenthydra.lunarwerx.com/"><img src="icons/agenthydra.svg" width="65" alt="AgentHydra"></a></td>
-<td><b>AgentHydra</b></td>
-<td>Every Claude Code, Codex and OpenCode session and every Claude and Codex account in one window, with cost and quota tracking. When an account hits its limit, the work moves to another by itself.</td>
-<td width="68"><a href="https://agenthydra.lunarwerx.com/" title="AgentHydra website"><img src="icons/_site.svg" width="17" alt="Website"></a></td>
-</tr>
-<tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/DevWebUI"><img src="icons/devwebui.svg" width="65" alt="DevWebUI"></a></td>
 <td><b>DevWebUI</b></td>
 <td>A GUI <i>and</i> an MCP control plane for the dev servers already running on your machine. Humans click, agents automate the same daemon.</td>
@@ -369,7 +363,7 @@ resells API access.
 <details>
 <summary><b>Is it self-hosted or cloud?</b></summary>
 
-Self-hosted and local-first by default. RepoYeti, AgentHydra and DevWebUI run as
+Self-hosted and local-first by default. RepoYeti and DevWebUI each run as
 a daemon on your own machine. SageThumbs 2K and QuickDictate are native Windows apps, and VectorMagik
 runs on Windows, Mac and Linux or in the browser.
 Where an optional cloud feature exists, such as RepoYeti's remote tunnel, it is off until
@@ -380,13 +374,11 @@ the two live tools (Codex Forecast, Model Odds) are hosted by us.
 <details>
 <summary><b>How do these tools work with AI agents?</b></summary>
 
-Several are built for agents as first-class users, not just people. **Five of the products
+Several are built for agents as first-class users, not just people. **Four of the products
 above ship an MCP server of their own**, all of them local and needing no account:
 
-- **DevWebUI** and **AgentHydra** expose their whole daemon over MCP, so an agent drives
-  exactly what a human clicks. AgentHydra also lets an agent ask which account it is
-  running as and how much quota is left before it fans out work, and its HSwarm (once ZergSwarm)
-  hands a batch of tasks to cheap AI models at once and returns every answer as data.
+- **DevWebUI** exposes its whole daemon over MCP, so an agent drives exactly what a human
+  clicks.
 - **RepoYeti**'s `repoyeti mcp` exposes local repos plus guarded remote commit and sync,
   and publishes its full HTTP API at `GET /api/openapi.json`.
 - **SageThumbs 2K**'s `st2k --mcp` renders a thumbnail for a RAW, PSD, HEIC or video file
