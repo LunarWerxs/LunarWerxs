@@ -234,7 +234,7 @@ Your IMDb list, straight into Radarr and Sonarr.
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/DevWebUI"><img src="icons/devwebui.svg" width="65" alt="DevWebUI"></a></td>
 <td><b>DevWebUI</b></td>
 <td>A GUI <i>and</i> an MCP control plane for the dev servers already running on your machine. Humans click, agents automate the same daemon.</td>
-<td width="68"><a href="https://devwebui.lunarwerx.com/" title="DevWebUI website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/DevWebUI" title="DevWebUI source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
+<td width="68"><a href="https://devwebui.lunarwerx.com/" title="DevWebUI website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/DevWebUI" title="DevWebUI on GitHub"><img src="icons/_code.svg" width="17" alt="GitHub"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://codex.lunarwerx.com/"><img src="icons/codexforecast.svg" width="65" alt="Codex Forecast"></a></td>
@@ -380,7 +380,6 @@ Two of the apps are services rather than downloads: Connections has a free plan 
 upgrades, and Accredited Capitalists is an invite-only membership.
 
 The bigger apps are proprietary: free for personal use, with a licence for work use.
-DevWebUI is source-available under PolyForm Noncommercial.
 
 - **SageThumbs 2K**: Free for personal use (optional Supporter US$2/mo or US$20/yr for Quick preview, screenshots, OCR, sync and MCP); Business subscription US$5/mo or US$50/yr per Windows PC. [Terms](https://sagethumbs.lunarwerx.com/#pricing)
 - **RepoYeti**: US$29 a year or US$3 a month per installation (subscription).
