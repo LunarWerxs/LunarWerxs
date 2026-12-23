@@ -373,15 +373,14 @@ as `com.lunarwerx/lunarwerx`, and from there on
 <details>
 <summary><b>What does LunarWerx software cost?</b></summary>
 
-For personal use, the tools above are free to download and use. Most of them are
-MIT-licensed open source, free for any use including commercial work, and YTSort is GPL-2.0.
+For personal use, the tools above are free to download and use. The small
+developer tools, such as NormWind, RoloDexter and AnatomyOf, are MIT-licensed open source, free for
+any use including commercial work, and YTSort is GPL-2.0.
 Two of the apps are services rather than downloads: Connections has a free plan with paid Pass
 upgrades, and Accredited Capitalists is an invite-only membership.
 
-RepoYeti, QuickDictate, VectorMagik, DevWebUI and IMDb Watcharr are
-source-available under PolyForm Noncommercial. They are free for personal and other
-noncommercial use; commercial use of all but IMDb Watcharr needs a licence.
-SageThumbs 2K is proprietary and free for personal and non-commercial use:
+The bigger apps are proprietary: free for personal use, with a licence for work use.
+DevWebUI is source-available under PolyForm Noncommercial.
 
 - **SageThumbs 2K**: Free for personal use (optional Supporter US$2/mo or US$20/yr for Quick preview, screenshots, OCR, sync and MCP); Business subscription US$5/mo or US$50/yr per Windows PC. [Terms](https://sagethumbs.lunarwerx.com/#pricing)
 - **RepoYeti**: US$29 a year or US$3 a month per installation (subscription).
