@@ -23,7 +23,7 @@
 </div>
 
 **LunarWerx Studios is an independent software studio that builds AI-powered developer
-tools, desktop utilities and everyday apps.** Everything below is shipped, most of it free for personal use and open source,
+tools, desktop utilities and everyday apps.** Everything below is shipped, most of it free for personal use,
 and most of it runs on your machine rather than ours. 🌙
 
 ## 🚀 Start here
@@ -84,6 +84,22 @@ Your IMDb list, straight into Radarr and Sonarr.
 
 <sub><img src="icons/_site.svg" width="13" alt=""> website &nbsp;&nbsp;<img src="icons/_code.svg" width="13" alt=""> source &nbsp;&nbsp;<img src="icons/_store.svg" width="13" alt=""> marketplace</sub>
 
+## ✨ And plenty more
+
+<a href="https://lunarwerx.com"><img src="icons/showcase/more.svg" width="100%" alt="More LunarWerx apps: Radiologist Buddy, Askarr, Model Odds, OperatorLink, Promptarr, Codex Forecast, YTSort, Billing Buddy, Skiparr, AnatomyOf, PyOverdrive, Packing Buddy, RoloDexter and Reel Buddy"></a>
+
+## 📦 Newest versions
+
+<p align="center">
+<a href="https://github.com/LunarWerxs/rbittorrent/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/rbittorrent?style=for-the-badge&label=rbittorrent&labelColor=15304D&color=E8492F" alt="Latest rbittorrent version"></a>
+<a href="https://github.com/LunarWerxs/SageThumbs-2k/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/SageThumbs-2k?style=for-the-badge&label=SageThumbs%202K&labelColor=15304D&color=E8492F" alt="Latest SageThumbs-2k version"></a>
+<a href="https://github.com/LunarWerxs/RepoYeti/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/RepoYeti?style=for-the-badge&label=RepoYeti&labelColor=15304D&color=E8492F" alt="Latest RepoYeti version"></a>
+<a href="https://github.com/LunarWerxs/QuickDictate/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/QuickDictate?style=for-the-badge&label=QuickDictate&labelColor=15304D&color=E8492F" alt="Latest QuickDictate version"></a>
+<a href="https://github.com/LunarWerxs/ThatOneFile/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/ThatOneFile?style=for-the-badge&label=ThatOneFile&labelColor=15304D&color=E8492F" alt="Latest ThatOneFile version"></a>
+<a href="https://github.com/LunarWerxs/VectorMagik/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/VectorMagik?style=for-the-badge&label=VectorMagik&labelColor=15304D&color=E8492F" alt="Latest VectorMagik version"></a>
+<a href="https://github.com/LunarWerxs/YTSort/releases/latest"><img src="https://img.shields.io/github/v/release/LunarWerxs/YTSort?style=for-the-badge&label=YTSort&labelColor=15304D&color=E8492F" alt="Latest YTSort version"></a>
+</p>
+
 ## 🖥 Desktop and browser utilities
 
 <table>
@@ -95,7 +111,7 @@ Your IMDb list, straight into Radarr and Sonarr.
 <td width="68"><a href="https://quickdictate.lunarwerx.com/" title="QuickDictate website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/QuickDictate" title="QuickDictate source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
 </tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/ThatOneFile"><b>T1F</b></a></td>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/ThatOneFile"><img src="icons/thatonefile.png" width="65" alt="ThatOneFile"></a></td>
 <td><b>ThatOneFile</b></td>
 <td>Instant, bloat-free native Rust file search for Windows, macOS, and Linux. Direct NTFS MFT, FSEvents, and inotify with O(1) live updates, CLI, and MCP.</td>
 <td width="68"><a href="https://thatonefile.com/" title="ThatOneFile website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/ThatOneFile" title="ThatOneFile releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
@@ -131,13 +147,13 @@ Your IMDb list, straight into Radarr and Sonarr.
 <td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rbittorrent" title="rbittorrent releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
 </tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibtorrent"><img src="icons/rbittorrent.png" width="65" alt="rlibtorrent"></a></td>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibtorrent"><img src="icons/rlibtorrent.svg" width="65" alt="rlibtorrent"></a></td>
 <td><b>rlibtorrent</b></td>
 <td>Native Rust BitTorrent engine and SDK powering rbittorrent. Full v1/v2 stack, adaptive write-burst storage, and 10,000+ torrent scale.</td>
 <td width="68"><a href="https://rlib.lunarwerx.com/" title="rlibtorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rlibtorrent" title="rlibtorrent storefront"><img src="icons/_code.svg" width="17" alt="Storefront"></a></td>
 </tr>
 <tr>
-<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibusenet"><img src="icons/rbittorrent.png" width="65" alt="rlibusenet"></a></td>
+<td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rlibusenet"><img src="icons/rlibusenet.svg" width="65" alt="rlibusenet"></a></td>
 <td><b>rlibusenet</b></td>
 <td>Native Rust Usenet library powering rbittorrent: NNTP over TLS, yEnc decoding, PAR2 repair, and built-in RAR/ZIP/7z archive unpack.</td>
 <td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rlibusenet" title="rlibusenet storefront"><img src="icons/_code.svg" width="17" alt="Storefront"></a></td>
@@ -176,7 +192,7 @@ Your IMDb list, straight into Radarr and Sonarr.
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/RepoYeti"><img src="icons/repoyeti.svg" width="65" alt="RepoYeti"></a></td>
 <td><b>RepoYeti</b></td>
 <td>Run git from your phone, safely. A self-hosted daemon plus a mobile PWA, with no force-push and fast-forward-only pulls.</td>
-<td width="68"><a href="https://repoyeti.com" title="RepoYeti website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/RepoYeti" title="RepoYeti source"><img src="icons/_code.svg" width="17" alt="Source"></a></td>
+<td width="68"><a href="https://repoyeti.com" title="RepoYeti website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/RepoYeti" title="RepoYeti releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/AnatomyOf"><img src="icons/anatomyof.svg" width="65" alt="AnatomyOf"></a></td>
