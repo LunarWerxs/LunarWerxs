@@ -28,30 +28,56 @@ and most of it runs on your machine rather than ours. 🌙
 
 ## 🚀 Start here
 
-Our most downloaded, picked by the counts, not by our favourites.
-
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://sagethumbs.lunarwerx.com/"><img src="icons/showcase/sagethumbs.jpg" width="100%" alt="SageThumbs 2K: thumbnails for the 521 formats Windows can't read"></a><br>
-<sub>DESKTOP UTILITY · NEARLY 25,000 DOWNLOADS</sub><br>
-<b>SageThumbs 2K</b><br>
-Explorer thumbnails for 521 file types Windows can't show, from a crash-isolated Rust shell extension.<br>
-<a href="https://github.com/LunarWerxs/SageThumbs-2k/releases/latest">Download for Windows</a>
+<a href="https://rbt.lunarwerx.com/"><img src="icons/showcase/rbittorrent.webp" width="100%" alt="rbittorrent"></a><br>
+<b><a href="https://rbt.lunarwerx.com/">rbittorrent</a></b><br>
+A torrent client for Windows, Mac and Linux, with Usenet built in.
 </td>
 <td width="33%" valign="top">
-<a href="https://normwind.lunarwerx.com/"><img src="icons/showcase/normwind.jpg" width="100%" alt="NormWind: normalize Tailwind classes"></a><br>
-<sub>DEVELOPER TOOL · 5,385 NPM DOWNLOADS IN A YEAR</sub><br>
-<b>NormWind</b><br>
-A zero-config CLI and GitHub Action that rewrites bloated Tailwind classes into canonical ones.<br>
-<a href="https://www.npmjs.com/package/@lunawerx/normwind">Get it on npm</a>
+<a href="https://sagethumbs.lunarwerx.com/"><img src="icons/showcase/sagethumbs.webp" width="100%" alt="SageThumbs 2K"></a><br>
+<b><a href="https://sagethumbs.lunarwerx.com/">SageThumbs 2K</a></b><br>
+Thumbnails for 521 file types Windows cannot show.
 </td>
 <td width="33%" valign="top">
-<a href="https://copilotsuite.us/"><img src="icons/showcase/copilotsuite.jpg" width="100%" alt="Copilot Suite: turn your snippets into Copilot tools"></a><br>
-<sub>VS CODE EXTENSION · 594 INSTALLS</sub><br>
-<b>Copilot Suite</b><br>
-Save code as reusable snippets and inject them into Copilot Chat, with toolsets and an MCP server bridging Claude Code and Codex.<br>
-<a href="https://marketplace.visualstudio.com/items?itemName=LunarWerx.copilot-suite">Install in VS Code</a>
+<a href="https://quickdictate.lunarwerx.com/"><img src="icons/showcase/quickdictate.webp" width="100%" alt="QuickDictate"></a><br>
+<b><a href="https://quickdictate.lunarwerx.com/">QuickDictate</a></b><br>
+Talk, and your words are typed into any Windows app.
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://thatonefile.com/"><img src="icons/showcase/thatonefile.webp" width="100%" alt="ThatOneFile"></a><br>
+<b><a href="https://thatonefile.com/">ThatOneFile</a></b><br>
+Find any file on your computer as you type.
+</td>
+<td width="33%" valign="top">
+<a href="https://vectormagik.lunarwerx.com/"><img src="icons/showcase/vectormagik.webp" width="100%" alt="VectorMagik"></a><br>
+<b><a href="https://vectormagik.lunarwerx.com/">VectorMagik</a></b><br>
+Turn pictures into clean SVG, PDF or EPS.
+</td>
+<td width="33%" valign="top">
+<a href="https://repoyeti.com"><img src="icons/showcase/repoyeti.webp" width="100%" alt="RepoYeti"></a><br>
+<b><a href="https://repoyeti.com">RepoYeti</a></b><br>
+Run git on your computer from your phone.
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://devwebui.lunarwerx.com/"><img src="icons/showcase/devwebui.webp" width="100%" alt="DevWebUI"></a><br>
+<b><a href="https://devwebui.lunarwerx.com/">DevWebUI</a></b><br>
+Start, stop and watch all your dev servers in one place.
+</td>
+<td width="33%" valign="top">
+<a href="https://normwind.lunarwerx.com/"><img src="icons/showcase/normwind.webp" width="100%" alt="NormWind"></a><br>
+<b><a href="https://normwind.lunarwerx.com/">NormWind</a></b><br>
+Makes long Tailwind classes short.
+</td>
+<td width="33%" valign="top">
+<a href="https://watcharr.lunarwerx.com"><img src="icons/showcase/watcharr.webp" width="100%" alt="IMDb Watcharr"></a><br>
+<b><a href="https://watcharr.lunarwerx.com">IMDb Watcharr</a></b><br>
+Your IMDb list, straight into Radarr and Sonarr.
 </td>
 </tr>
 </table>
@@ -101,7 +127,7 @@ Save code as reusable snippets and inject them into Copilot Chat, with toolsets 
 <tr>
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/rbittorrent"><img src="icons/rbittorrent.png" width="65" alt="rbittorrent"></a></td>
 <td><b>rbittorrent</b></td>
-<td>BitTorrent and Usenet in one fast Rust app for Windows, Linux and macOS, built to hold 10,000+ torrents with minimal memory. Drop-in for Sonarr and Radarr.</td>
+<td>A torrent client for Windows, Linux and macOS, with Usenet built in. Holds 10,000+ torrents and connects to Sonarr and Radarr.</td>
 <td width="68"><a href="https://rbt.lunarwerx.com/" title="rbittorrent website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/rbittorrent" title="rbittorrent releases"><img src="icons/_code.svg" width="17" alt="Releases"></a></td>
 </tr>
 <tr>
