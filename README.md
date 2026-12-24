@@ -120,7 +120,7 @@ Your IMDb list, straight into Radarr and Sonarr.
 <td width="93" height="90" align="center"><a href="https://github.com/LunarWerxs/ThatOneProcess"><img src="icons/thatoneprocess.png" width="65" alt="ThatOneProcess"></a></td>
 <td><b>ThatOneProcess</b></td>
 <td>Process explorer and task manager for Windows. See what is running, what started it, what slowed the PC down and what locks a file. In development, no download yet.</td>
-<td width="68"><a href="https://github.com/LunarWerxs/ThatOneProcess" title="ThatOneProcess on GitHub"><img src="icons/_code.svg" width="17" alt="GitHub"></a></td>
+<td width="68"><a href="https://thatoneprocess.com/" title="ThatOneProcess website"><img src="icons/_site.svg" width="17" alt="Website"></a> <a href="https://github.com/LunarWerxs/ThatOneProcess" title="ThatOneProcess on GitHub"><img src="icons/_code.svg" width="17" alt="GitHub"></a></td>
 </tr>
 <tr>
 <td width="93" height="90" align="center"><a href="https://vectormagik.lunarwerx.com/"><img src="icons/vectormagik.svg" width="65" alt="VectorMagik"></a></td>
